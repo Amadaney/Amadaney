@@ -17,9 +17,10 @@
 Recent IT graduate passionate about web development and artificial intelligence.
 I enjoy building functional products and constantly exploring new tools and technologies.
 
-- 🎓 B.S. Information Technology — UNESUM (2025) · Registered SENESCYT 2026
+- 🎓 B.S. Information Technology — UNESUM (finished 2025 · degree June 2026, SENESCYT)
+- 💻 Freelance web developer building bilingual sites for small businesses in the US
 - 🤖 Looking to specialize in AI — how it works, how to build it, how to use it
-- 💼 Open to internships and junior roles in web dev or IT
+- 💼 Open to freelance projects and junior remote roles in web development
 - 🎨 Into art, drawing and UI/web design
 - 🌱 Always learning · Open to feedback and growth
 - ✨ Curious by nature — if it's a new tool, I'm probably already trying it
@@ -32,7 +33,7 @@ I enjoy building functional products and constantly exploring new tools and tech
 
 
 
-![My Skills](https://skillicons.dev/icons?i=js,html,css,python,flutter,firebase,mysql,git,vscode&theme=dark)
+![My Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,supabase,postgres,firebase,html,css,python,git&theme=dark)
 
 
 
@@ -40,12 +41,18 @@ I enjoy building functional products and constantly exploring new tools and tech
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 
-**[EmocionaU](https://plataforma-de-dialogo-foro.web.app)** — AI-Powered Emotional Support Platform
+**[Coyote Bohemio](https://coyotebohemio.netlify.app)** — Bilingual restaurant website & digital menu (Ridgewood, NY) · *client project, live*
+Menu with photo carousels, printable menu, QR access and an admin panel so the owner can edit prices, photos and sold-out items without touching code.
+`Next.js 15` · `React 19` · `TypeScript` · `Tailwind` · `Supabase`
 
-Web app for university students integrating ChatGPT API with Firebase for real-time, empathetic dialogue and secure role-based access.
+**[Nail Studio](https://github.com/Amadaney/nail-studio)** — Booking website for a nail salon in the US · *client project, in progress*
+Online booking where the database itself prevents double bookings, row-level security, bilingual EN/ES admin panel and unit tests.
+`Next.js` · `TypeScript` · `Supabase (PostgreSQL, RLS)` · `Vitest`
 
+**[EmocionaU](https://plataforma-de-dialogo-foro.web.app)** — AI-powered emotional support platform · *thesis project, live*
+Web app for university students integrating the ChatGPT API with Firebase for real-time dialogue, a forum and role-based access.
 `JavaScript` · `HTML/CSS` · `ChatGPT API` · `Firebase`
 
 ---
