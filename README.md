@@ -35,7 +35,7 @@ I enjoy building functional products and constantly exploring new tools and tech
 
 ### 🚀 Featured Projects
 
-**[Coyote Bohemio](https://coyotebohemionyc.com)** — Bilingual restaurant website & digital menu (Ridgewood, NY) · *client project, live*<br>
+**[Coyote Bohemio](https://coyotebohemio.netlify.app)** — Bilingual restaurant website & digital menu (Ridgewood, NY) · *client project, live*<br>
 Menu with photo carousels, printable menu, QR access and an admin panel so the owner can edit prices, photos and sold-out items without touching code.<br>
 `Next.js 15` · `React 19` · `TypeScript` · `Tailwind` · `Supabase`
 
