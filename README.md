@@ -51,17 +51,56 @@ The database itself prevents double bookings; row-level security, admin panel an
 
 ### ✨ Live Demos
 
-Website templates for small businesses, ready to adapt. *All businesses are fictional.*
+Website templates for small businesses, ready to adapt. Click any image to try it. *All businesses are fictional.*
 
-| Demo | For | What it does | Code |
-|---|---|---|---|
-| **[Dulce Cacao](https://dulce-cacao-demo.netlify.app)** | Small shops | Cart and order via WhatsApp | [repo](https://github.com/Amadaney/tienda-whatsapp-demo) |
-| **[Costa Viva](https://costa-viva-demo.netlify.app)** | Real estate | Property filters, video tour and map | [repo](https://github.com/Amadaney/inmobiliaria-costa-demo) |
-| **[Filo & Barba](https://filo-barba-demo.netlify.app)** | Barbershops | 3-step booking via WhatsApp | [repo](https://github.com/Amadaney/barberia-demo) |
-| **[Sonrisa Clara](https://sonrisa-clara-demo.netlify.app)** | Dental clinics | Appointment requests and insurance info | [repo](https://github.com/Amadaney/clinica-dental-demo) |
-| **[Brillo Cleaning](https://brillo-cleaning-demo.netlify.app)** | Home cleaning | Instant price quote that books on WhatsApp | [repo](https://github.com/Amadaney/limpieza-demo) |
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://dulce-cacao-demo.netlify.app"><img src="assets/demos/dulce-cacao.png" width="100%" alt="Dulce Cacao live demo"></a><br>
+<b><a href="https://dulce-cacao-demo.netlify.app">Dulce Cacao</a></b><br>
+<sub>Small shop · cart and order via WhatsApp · <a href="https://github.com/Amadaney/tienda-whatsapp-demo">code</a></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://costa-viva-demo.netlify.app"><img src="assets/demos/costa-viva.png" width="100%" alt="Costa Viva live demo"></a><br>
+<b><a href="https://costa-viva-demo.netlify.app">Costa Viva</a></b><br>
+<sub>Real estate · filters, video tour slot and map · <a href="https://github.com/Amadaney/inmobiliaria-costa-demo">code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://filo-barba-demo.netlify.app"><img src="assets/demos/filo-barba.png" width="100%" alt="Filo & Barba live demo"></a><br>
+<b><a href="https://filo-barba-demo.netlify.app">Filo & Barba</a></b><br>
+<sub>Barbershop · 3-step booking via WhatsApp · <a href="https://github.com/Amadaney/barberia-demo">code</a></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://sonrisa-clara-demo.netlify.app"><img src="assets/demos/sonrisa-clara.png" width="100%" alt="Sonrisa Clara live demo"></a><br>
+<b><a href="https://sonrisa-clara-demo.netlify.app">Sonrisa Clara</a></b><br>
+<sub>Dental clinic · appointment requests · <a href="https://github.com/Amadaney/clinica-dental-demo">code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://brillo-cleaning-demo.netlify.app"><img src="assets/demos/brillo-cleaning.png" width="100%" alt="Brillo Cleaning live demo"></a><br>
+<b><a href="https://brillo-cleaning-demo.netlify.app">Brillo Cleaning</a></b><br>
+<sub>Home cleaning · instant price quote · <a href="https://github.com/Amadaney/limpieza-demo">code</a></sub>
+</td>
+<td width="50%" align="center" valign="middle">
+<b>Your business could be next 🌱</b><br>
+<sub><a href="https://www.linkedin.com/in/linda-liu-pin-b01486410">Tell me what you need →</a></sub>
+</td>
+</tr>
+</table>
 
 Bilingual EN/ES · `Astro` · `CSS` · `JavaScript` / `TypeScript`
+
+---
+
+### 💼 Work with me
+
+**Available for freelance: landing pages from $150.**
+Bilingual (EN/ES) sites for small businesses, with WhatsApp contact built in.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Linda%20Liu%20Pin-7B2D42?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/linda-liu-pin-b01486410)
 
 ---
 
