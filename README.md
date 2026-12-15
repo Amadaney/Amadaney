@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=7B2D42&height=180&section=header&text=Linda%20Liu%20Pin&fontSize=42&fontColor=F5DEB3&animation=twinkling&fontAlignY=35&desc=IT%20Engineer%20%C2%B7%20Web%20Dev%20%C2%B7%20AI%20Enthusiast&descAlignY=55&descFontColor=ffffff&descFontSize=15&font=Cinzel&size"/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Cinzel&size=18&duration=3000&pause=1000&color=F5DEB3&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Linda+%F0%9F%91%8B;Building+web+apps+%26+AI+solutions+%F0%9F%A4%96;Always+learning%2C+always+creating+%E2%9C%A8;Open+to+work+%F0%9F%87%AA%F0%9F%87%A8)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Cinzel&size=18&duration=3000&pause=1000&color=B8546A&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Linda+%F0%9F%91%8B;Building+web+apps+%26+AI+solutions+%F0%9F%A4%96;Always+learning%2C+always+creating+%E2%9C%A8;Open+to+work+%F0%9F%87%AA%F0%9F%87%A8)
 
 </div>
 
