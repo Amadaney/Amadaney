@@ -35,16 +35,16 @@ I enjoy building functional products and constantly exploring new tools and tech
 
 ### 🚀 Featured Projects
 
-**[Coyote Bohemio](https://coyotebohemionyc.com)** — Bilingual restaurant website & digital menu (Ridgewood, NY) · *client project, live*
-Menu with photo carousels, printable menu, QR access and an admin panel so the owner can edit prices, photos and sold-out items without touching code.
+**[Coyote Bohemio](https://coyotebohemionyc.com)** — Bilingual restaurant website & digital menu (Ridgewood, NY) · *client project, live*<br>
+Menu with photo carousels, printable menu, QR access and an admin panel so the owner can edit prices, photos and sold-out items without touching code.<br>
 `Next.js 15` · `React 19` · `TypeScript` · `Tailwind` · `Supabase`
 
-**[EmocionaU](https://plataforma-de-dialogo-foro.web.app)** — AI-powered emotional support platform · *thesis project, live*
-Web app for university students integrating the ChatGPT API with Firebase for real-time dialogue, a forum and role-based access.
+**[EmocionaU](https://plataforma-de-dialogo-foro.web.app)** — AI-powered emotional support platform · *thesis project, live*<br>
+Web app for university students integrating the ChatGPT API with Firebase for real-time dialogue, a forum and role-based access.<br>
 `JavaScript` · `HTML/CSS` · `ChatGPT API` · `Firebase`
 
-**[Nail Studio](https://github.com/Amadaney/nail-studio)** — Booking website for a nail salon · *in progress*
-The database itself prevents double bookings; row-level security, admin panel and unit tests.
+**[Nail Studio](https://github.com/Amadaney/nail-studio)** — Booking website for a nail salon · *in progress*<br>
+The database itself prevents double bookings; row-level security, admin panel and unit tests.<br>
 `Next.js` · `TypeScript` · `Supabase (PostgreSQL, RLS)` · `Vitest`
 
 ---
@@ -101,18 +101,6 @@ Bilingual EN/ES · `Astro` · `CSS` · `JavaScript` / `TypeScript`
 Bilingual (EN/ES) sites for small businesses, with WhatsApp contact built in.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Linda%20Liu%20Pin-7B2D42?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/linda-liu-pin-b01486410)
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Amadaney&show_icons=true&hide_border=true&bg_color=0d1117&title_color=F5DEB3&icon_color=7B2D42&text_color=ffffff)
-
-![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Amadaney&layout=compact&hide_border=true&bg_color=0d1117&title_color=F5DEB3&text_color=ffffff)
-
-</div>
 
 ---
 
