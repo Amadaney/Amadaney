@@ -1,84 +1,51 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7B2D42&height=180&section=header&text=Linda%20Liu%20Pin&fontSize=42&fontColor=F5DEB3&animation=twinkling&fontAlignY=35&desc=IT%20Engineer%20%C2%B7%20Web%20Dev%20%C2%B7%20AI%20Enthusiast&descAlignY=55&descFontColor=ffffff&descFontSize=15&font=Cinzel&size"/>
+<img src="assets/banner.svg" alt="Linda Liu Pin · IT Engineer · Web Developer" width="100%"/>
 
+<br/><br/>
 
+![IT Engineer](https://img.shields.io/badge/IT_Engineer-UNESUM-2e1f4d?style=flat-square&labelColor=21262d&color=2e1f4d)
+![Focus](https://img.shields.io/badge/Focus-Web_Dev_·_AI-2e1f4d?style=flat-square&labelColor=21262d&color=2e1f4d)
+![Status](https://img.shields.io/badge/Status-Open_to_work-2e1f4d?style=flat-square&labelColor=21262d&color=2e1f4d)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Cinzel&size=18&duration=3000&pause=1000&color=F5DEB3&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Linda+%F0%9F%91%8B;Building+web+apps+%26+AI+solutions+%F0%9F%A4%96;Always+learning%2C+always+creating+%E2%9C%A8;Open+to+work+%F0%9F%87%AA%F0%9F%87%A8)
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2e1f4d?style=flat-square&logo=linkedin&labelColor=21262d&color=2e1f4d)](https://www.linkedin.com/in/linda-liu-pin-b01486410)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2e1f4d?style=flat-square&logo=astro&labelColor=21262d&color=2e1f4d)](https://linda-liu-portfolio.netlify.app)
 
 </div>
 
----
+## ✦ About me
 
-### 🪷 About me
+I'm **Linda**, an IT Engineer from Ecuador 🇪🇨. I build **bilingual websites** (EN/ES) for small businesses: menus, bookings and online stores that owners can update themselves.
 
-Recent IT graduate passionate about web development and artificial intelligence.
-I enjoy building functional products and constantly exploring new tools and technologies.
+I like turning ideas into things people can click. Outside code I draw, play video games and edit short videos. I live with two pixel cats: **Daemon** and **Crystal** 🐾
 
-- 🎓 B.S. Information Technology — UNESUM (finished 2025 · degree June 2026, SENESCYT)
-- 💻 Freelance web developer building bilingual sites for small businesses in the US
-- 🤖 Looking to specialize in AI — how it works, how to build it, how to use it
-- 💼 Open to freelance projects and junior remote roles in web development
-- 🎨 Into art, drawing and UI/web design
-- 🌱 Always learning · Open to feedback and growth
-- ✨ Curious by nature — if it's a new tool, I'm probably already trying it
+## 🛠️ Tech Stack
 
----
+[![Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,astro,supabase,postgres,firebase,python,git&theme=dark)](https://skillicons.dev)
 
-### 🛠️ Tech Stack
+**Frontend:** `Next.js` · `React` · `TypeScript` · `Tailwind` · `Astro`<br/>
+**Backend:** `Supabase` · `PostgreSQL` · `Firebase`<br/>
+**Tools:** `Git` · `Netlify` · `Vitest` · `Claude Code`
+
+## 📂 Featured Projects
+
+<table>
+<tr>
+<td><a href="https://coyotebohemio.netlify.app"><img src="assets/card-01.svg" alt="Coyote Bohemio: bilingual restaurant menu" width="100%"/></a></td>
+<td><a href="https://github.com/Amadaney/nail-studio"><img src="assets/card-02.svg" alt="Nail Studio: booking website" width="100%"/></a></td>
+</tr>
+<tr>
+<td><a href="https://plataforma-de-dialogo-foro.web.app"><img src="assets/card-03.svg" alt="EmocionaU: AI emotional support platform" width="100%"/></a></td>
+<td><a href="https://dulce-cacao-demo.netlify.app"><img src="assets/card-04.svg" alt="Dulce Cacao: online store with WhatsApp orders" width="100%"/></a></td>
+</tr>
+</table>
+
+## 📊 Activity
 
 <div align="center">
 
-
-
-![My Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,supabase,postgres,firebase,html,css,python,git&theme=dark)
-
-
+![Stats](https://github-readme-stats.vercel.app/api?username=Amadaney&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=e6edf3)
 
 </div>
 
----
-
-### 🚀 Featured Projects
-
-**[Coyote Bohemio](https://coyotebohemio.netlify.app)** — Bilingual restaurant website & digital menu (Ridgewood, NY) · *client project, live*
-Menu with photo carousels, printable menu, QR access and an admin panel so the owner can edit prices, photos and sold-out items without touching code.
-`Next.js 15` · `React 19` · `TypeScript` · `Tailwind` · `Supabase`
-
-**[Nail Studio](https://github.com/Amadaney/nail-studio)** — Booking website for a nail salon in the US · *client project, in progress*
-Online booking where the database itself prevents double bookings, row-level security, bilingual EN/ES admin panel and unit tests.
-`Next.js` · `TypeScript` · `Supabase (PostgreSQL, RLS)` · `Vitest`
-
-**[EmocionaU](https://plataforma-de-dialogo-foro.web.app)** — AI-powered emotional support platform · *thesis project, live*
-Web app for university students integrating the ChatGPT API with Firebase for real-time dialogue, a forum and role-based access.
-`JavaScript` · `HTML/CSS` · `ChatGPT API` · `Firebase`
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Amadaney&show_icons=true&hide_border=true&bg_color=0d1117&title_color=F5DEB3&icon_color=7B2D42&text_color=ffffff)
-
-
-
-
-
-![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Amadaney&layout=compact&hide_border=true&bg_color=0d1117&title_color=F5DEB3&text_color=ffffff)
-
-
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7B2D42&height=100&section=footer"/>
-
-</div>
+<p align="center">✨ Thanks for visiting! Daemon &amp; Crystal say hi ✨</p>
